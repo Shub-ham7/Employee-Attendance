@@ -9,8 +9,8 @@ Static app (HTML + CSS + JavaScript). No build step, no server needed.
 
 ## Run locally
 Open index.html in a browser, or from this folder run:
-    python3 -m http.server 8000
-then visit http://localhost:8000
+    python3 -m http.server 5173
+then visit http://localhost:5173
 
 ## Settings
 In app.js, change LATE="09:30" to your office's late cutoff.
